@@ -4,6 +4,46 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Semantic Layout Elements</title>
+        <style>
+            @import url('https://fonts.googleapis.com/css2?family=Bitcount+Single:wght@100..900&display=swap');
+
+            header{
+                color: white;
+                background-color: #000000;
+                padding: 20px;
+                font-family: bitcount single;
+            }
+
+            nav{
+                color: white;
+                background-color: lightblue;
+                padding: 20px;
+            }
+
+            main, aside{
+                box-sizing: border-box;
+                float: left;
+                height: 400px;
+                padding: 20px;
+            }
+
+            main{
+                width: 70%;
+                background-color: white;
+            }
+
+            aside{
+                width: 30%;
+                background-color: lightgray;
+            }
+
+            footer{
+                color: white;
+                background-color: midnightblue;
+                padding: 20px;
+                text-align: center;
+            }
+        </style>
     </head>
     <body>
         <header>
