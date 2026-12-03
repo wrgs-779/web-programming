@@ -50,7 +50,8 @@
             <p class="question">
                 Which variables in the code sample below are local, and which ones are global?
             </p>
-            <pre><code class="language-js">const stateTaxRate = 0.06;
+            <pre><code class="language-js">
+                const stateTaxRate = 0.06;
                 const federalTaxRate = 0.11;
 
                 function calculateTaxes(wages){
@@ -60,7 +61,7 @@
                     return totalTaxes;
                 }</code></pre>
             <div class="answer">
-                Replace this text with the solution to the above question/problem.
+                the global variables are the const declared outside of the the function, while local variables are the const declared within
             </div>
 
             <b>Question 4</b>
@@ -75,7 +76,7 @@
                 alert("The sum is " + sum);
                 addTwoNumbers(3,7);</code></pre>
             <div class="answer">
-                Replace this text with the solution to the above question/problem.
+                A local variable is being declared outside of its scope
             </div>
 
             <b>Question 5</b>
@@ -206,9 +207,19 @@ console.log("Problem 4");
 // After you define the function (write the function), then invoke it like so: 
 // 		console.log(calculateGrossEarnings(10,41));
 // 		(you should see 415 in the console)
+function calculateGrossEarnings(hourlyRate, hoursWorked){
+    if(hoursWorked > 40){
+        const regularPay = 40 * hourlyRate;
+        const overtimeHours = hoursWorked - 40;
+        const overtimeRate = hourlyRate * 1.5;
+        const overtimePay = overtimeHours * overtimeRate;
+        return regularPay + overtimePay;
+    }else{
+        return hoursWorked * hourlyRate;
+    }
+}
 
-
-
+console.log(calculateGrossEarnings(10,41));
 
 
 console.log("Problem 5");

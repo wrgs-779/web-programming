@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Objects and Methods</title>
+        <script>
+            const dog = {
+                breed: "shepard",
+                height: 5,
+                vaccinated: true,
+                name: "Bruno",
+                bark: function (){
+                    alert("Ruff!!!" + this.name);
+                }
+            };
+
+            dog.bark();
+            console.error("Fooo");
+
+            console.log(dog);
+            console.log(dog.breed);
+            dog.name = "Lassie";
+            dog.age = 7;
+            console.log(dog);
+
+            // bracket notation
+            dog["name"] = "Snoopy";
+
+            const myBirthday = {
+                month: "March",
+                day: 30,
+                year: 2001
+            };
+
+        </script>
+    </head>
+    <body>
+        
+    </body>
+</html>

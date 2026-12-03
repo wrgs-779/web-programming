@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Flexbox Starter Code</title>
+        <style>
+    
+    
+        div{ 
+            border: 1px solid black;
+        }
+        
+        /* START HERE */
+        #container{
+            display: flex;
+            height: 300px;
+            justify-content: space-evenly;
+            align-items: start;
+            flex-direction: column;
+        }
+        
+
+        #container div{
+            height: 100px;
+            flex: 1;
+        }
+
+        #container div.bigger{
+            flex: 2;
+        }
+    
+        </style>
+    </head>
+    <body>
+        <div id="container">
+        <div>DIV 1</div>
+        <div class="bigger">DIV 2</div>
+        <div>DIV 3</div>
+        </div>
+    </body>
+    </html>
