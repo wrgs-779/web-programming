@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Methods</title>
+    <script>
+        const dog = {
+            name: "Lassie",
+            breed: "Boder Collie",
+            bark: function(){
+                alert("Ruff!!!!");
+            }, 
+            eat: function(amount){
+                console.log("Just ate " + amount);
+            }
+        };
+
+        dog.bark();
+        dog.eat(10);
+
+        // alert("Hello!");
+        // console.log("Hello!");
+        console.log(console);
+
+        const purchaseOrder = {
+            customerName: "Bob Smith",
+            productName: "Bike",
+            productPrice: 199.99,
+            taxRate: 0.05,
+            printReceipt: function(){
+                // add the taxes:
+                const totalPrice = this.productPrice * (1 + this.taxRate);
+                console.log("Customer: " + this.customerName);
+                console.log("Product: " + this.productName);
+                console.log("Price: " + this.productPrice);
+                console.log("Total Price: " + totalPrice);
+
+            }
+        };
+        purchaseOrder.printReceipt();
+
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

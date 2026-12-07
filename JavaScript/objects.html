@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Objects</title>
+        <script>
+
+            const myDog = {
+                 name: "Buster"
+                 breed: "mutt"
+                 age:3
+                 vaccinated:true};
+            
+            console.log(typeof myDog);
+            console.log(myDog.name);
+            console.log.(myDog);
+
+            myDog.name = "Milo";
+            myDog.weight = 20;
+            console.log(myDog);
+
+            const yourDog = {};
+            yourDog.name = prompt("Enter your dog's name");
+
+            myDog["name"] = "Snoopy";
+
+            const today = {month: "october", day:16, year: 2024};
+            console.log(today);
+            console.log(today, month);
+            console.log(today["year"]);
+
+
+
+            const car = {
+                make: "Dodge",
+                model: "Journey",
+                engine: {
+                    cyclinders: 8,
+                    horsePower: 250
+                }
+            };
+
+            console.log(car.engine.cylinders);
+            console.log(car["engine"]["horsePower"]);
+
+        </script>
+        
+    </head>
+    <body>
+        
+    </body>
+</html>

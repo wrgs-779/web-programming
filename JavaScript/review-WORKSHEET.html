@@ -35,7 +35,7 @@
             <pre><code class="language-js">let grade = calculateLetterGrade(96);
                 submitFinalGrade(grade);</code></pre>
             <div class="answer">
-                Replace this text with the solution to the above question/problem.
+                submitFinalGrade(grade)
             </div>
 
             <b>Question 2</b>
@@ -43,7 +43,7 @@
                 Explain the difference between a <b>local variable</b> and a <b>global variable</b>.
             </p>
             <div class="answer">
-                Replace this text with the solution to the above question/problem.
+                local variable are called from within its own function, as opposed to being a global variable which is declare outside and is allowed to be called indepedently
             </div>
 
             <b>Question 3</b>
@@ -84,7 +84,7 @@
                 True or false - All user input defaults to being a string, even if the user enters a number.
             </p>
             <div class="answer">
-                Replace this text with the solution to the above question/problem.
+                True
             </div>
 
             <b>Question 6</b>
@@ -92,7 +92,7 @@
                 What function would you use to convert a string to an integer number?
             </p>
             <div class="answer">
-                Replace this text with the solution to the above question/problem.
+                parseInt
             </div>
 
             <b>Question 7</b>
@@ -125,7 +125,7 @@
                 x *= 2;
                 console.log(x);</code></pre>
             <div class="answer">
-                Replace this text with the solution to the above question/problem.
+                20
             </div>
 
             <b>Question 10</b>
@@ -156,7 +156,14 @@ const daysPerYear = 365;
 // After you declare the function, then invoke it like so:
 // 		console.log(convertToDays(7));
 //		(you should see 2555 in the console)
+const numOfYears = 1
+function convertToDays(daysPerYear, numOfYears){
+    const numOfDays = numOfYears * daysPerYear;
+    return numOfDays;
+    
+};
 
+console.log(convertToDays(7))
 
 
 console.log("Problem 2");

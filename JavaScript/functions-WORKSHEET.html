@@ -26,7 +26,7 @@
                 What is a function, and why would you ever want to use one in your code?
             </p>
             <div class="answer">
-                Replace this text with the solution to the above question/problem.
+                Functions allow for the execution of a group of statements with no need for the repetitive coding
             </div>
 
             <b>Question 2</b>
@@ -34,7 +34,7 @@
                 What do you call the values that get passed into a function?
             </p>
             <div class="answer">
-                Replace this text with the solution to the above question/problem.
+                parameters
             </div>
 
             <b>Question 3</b>
@@ -42,7 +42,7 @@
                 What is the 'body' of a function, and what are the characters that enclose the body of a function?
             </p>
             <div class="answer">
-                Replace this text with the solution to the above question/problem.
+                
             </div>
 
             <b>Question 4</b>
@@ -50,7 +50,7 @@
                 What does it mean to 'call', or 'invoke' a function (note that 'calling' and 'invoking' a function mean the same thing)?
             </p>
             <div class="answer">
-                Replace this text with the solution to the above question/problem.
+                calling for a function invokes an output in which the function provides an output in its assiigned position
             </div>
 
             <b>Question 5</b>
@@ -58,7 +58,7 @@
                 If a function has more than one parameter, what character do you use to separate those parameters?
             </p>
             <div class="answer">
-                Replace this text with the solution to the above question/problem.
+                you would use a comma (,)
             </div>
 
             <b>Question 6</b>
@@ -71,7 +71,7 @@ function convertKilometersToMiles(km)
                 </code></pre>
             </p>
             <div class="answer">
-                Replace this text with the solution to the above question/problem.
+                There is no information set for the functions parameter 
             </div>
 
             <b>Question 7</b>
@@ -84,7 +84,7 @@ alert("Hello " + name + "!");
                 </code></pre>
             </p>
             <div class="answer">
-                Replace this text with the solution to the above question/problem.
+                I believe the code that returns the value is alert(the second option). alert should take on some of the same capabilties while in addition reprompting itself with the newly provided info 
             </div>
 
             <h1>Coding Problems</h1>
@@ -103,9 +103,13 @@ alert("Hello " + name + "!");
             Declare a function named sayHello.
             In the body of the function, write code that console logs "Hello!"
 
-            After you declare the function, invoke it (in other words, 'call' the function).
             */
+                function sayHello(){
+                    
+                    console.log("Hello!");
 
+                }
+                    sayHello();
 
             console.log("Problem 2");
             /*
@@ -119,7 +123,13 @@ alert("Hello " + name + "!");
 			            
 			After declaring the function, invoke/call it, and make sure to pass in a parameter.
             */
+           function greetUser(userName){
+                const user = prompt("Enter Your Name");
+                alert("Greetings" + " " + user );
+                
+           };
 
+           greetUser();
 
             console.log("Problem 3");
             /*
@@ -137,7 +147,15 @@ alert("Hello " + name + "!");
 		   const total = addNumbers(3,5);
 		   console.log(total);
            */
+          function addNumbers(number1, number2){
+            const sum = number1 + number2;
+            return sum;
 
+          };
+
+           const total = addNumbers(34,73);
+		   console.log(total)
+          
 
 
             console.log("Problem 4");
@@ -152,7 +170,14 @@ alert("Hello " + name + "!");
 			and store the return value in a variable named userFullName.
 			Then console log the userFullName variable.
             */
+            function getFullName(firstName, lastName){
+                const fullName = firstName + " " + lastName;
+                console.log("Hello " + fullName);
+            };
 
+            
+            const userFullName = getFullName("Percy","Jackson");
+            console.log(userFullName)
             
 
             console.log("Problem 5");
@@ -169,7 +194,14 @@ alert("Hello " + name + "!");
             Assign the return value to a variable named distanceInKilometers
             Finally, console log the variable distanceInKilometers.
             */
+            function convertMilesToKilometers(distanceInMiles){
+                const kilo = distanceInMiles * 1.609344;
+                return kilo;
+            }
 
+            convertMilesToKilometers(10);
+            const distanceInKilmeters = convertMilesToKilometers(10);
+            console.log(distanceInKilmeters);
 
            </script>
         </main>

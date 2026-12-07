@@ -26,42 +26,54 @@
 		  Why is an IF statement known as a <b>control structure</b>?
 		</p>
 		<div class="answer">
-		  Replace this text with answer/solution to the above problem
+		  Because its functions directs the path in which the code will go when excuted
 		</div> 
 		<h4>Question 2</h4>
 		<p class="question">
 		  There are other control structures in JavaScript that we'll be learning about soon. Use your google skills to look up the other control structures in JavaScript and list them below.
 		</p>
 		<div class="answer">
-		  Replace this text with answer/solution to the above problem
+		 <ol>
+            <li>If</li>
+            <li>switch</li>
+            <li>for</li>
+            <li>while</li>
+            <li>do...while</li>
+            <li>for...of</li>
+            <li>for...in</li>
+            <li>break</li>
+            <li>continue</li>
+            <li>return</li>
+            <li>throw</li>
+         </ol>
 		</div>      
 		<h4>Question 3</h4>
 		<p class="question">
 		  What is a <b>boolean expression</b>?
 		</p>
 		<div class="answer">
-		  Replace this text with answer/solution to the above problem
+		  An expression that answers to a true or false staement
 		</div>
 		<h4>Question 4</h4>
 		<p class="question">
 		  What is the 'equality operator', and what is it used for? How is it different from the assignment operator?
 		</p>
 		<div class="answer">
-		  Replace this text with answer/solution to the above problem
+		  "==" (equality operator) is used to check for the equality between two values
 		</div>
 		<h4>Question 5</h4>
 		<p class="question">
 		  Why is it important to properly indent your code when writing IF statements?
 		</p>
 		<div class="answer">
-		  Replace this text with answer/solution to the above problem
+		  To show proper hierarchical structure, organizing your code and making it easier to read and find overall 
 		</div>
 		<h4>Question 6</h4>
 		<p class="question">
 		  What is a code block in JavaScript?
 		</p>
 		<div class="answer">
-		  Replace this text with answer/solution to the above problem
+		  A statement(s), within the curly brackets
 		</div>
 		
 		<h1>Coding Problems</h1>
@@ -87,6 +99,15 @@ console.log("PROBLEM 1");
 // Then log the value of willPass.
 
  
+let averageGrade = 71.2;
+ let willPass ;
+ if(averageGrade > 70){
+    willPass = true
+ }else{
+    willPass = false
+ };
+
+ console.log(willPass)
 
 //Problem 2
 console.log("PROBLEM 2");
@@ -97,7 +118,12 @@ console.log("PROBLEM 2");
 // (Remember that all user input in JavaScript default to being a string).
 // Write an IF statement that checks to see if userInput is greater than 50.
 // If userInput is greater than 50 the IF statement should run code that logs: 'More than 50!'
+ input = prompt("Enter a number!");
+            if(input > 50){
+                console.log("More than 50!");
+            }else{
 
+            }
 
 
 
@@ -108,7 +134,14 @@ console.log("PROBLEM 3");
 // (note that the userInput variable was declared in the previous problem)
 // If the condition is true, then log 'Equal to or more than 75!'.
 // If the condition is false, then log: 'Less than 75!'
+ input = prompt("Enter your age");
+            if(input < 75){
+                console.log("less than 75");
+            }else if(input >= 75){
+                console.log("Equal to or more than 75!");
+            }else{
 
+            };
 
 
 
@@ -121,7 +154,19 @@ console.log("PROBLEM 4");
 // If userInput is less than 10, then log: "Not yet a double digit!"
 // If userInput is less than or equal to 99, then log: "Almost a big number"
 // If userInput is greater than 99, then log: "Triple digits!"
+const userInput = prompt("Enter any number ")
 
+if(userInput < 0){
+    console.log("In the hole!");
+}else if(userInput == 0){
+    console.log("That's nothing!");
+}else if(userInput < 10){
+    console.log("Not yet a double digit!");
+}else if(userInput <= 99){
+    console.log("Almost a big number");
+}else if(userInput > 99){
+    console.log("Triple digits!");
+};
 
 // Problem 5
 console.log("PROBLEM 5");
@@ -129,6 +174,19 @@ console.log("PROBLEM 5");
 // Then convert the temperature to fahrenheit.
 // If the fahrenheit temperature is less than or equal to 60 then log "Stay indoors!"
 // Otherwise, log "Go outside!"
+const celsius = prompt("Enter the temperature in celsius");
+function todaysWeather(celsius){
+    const fahrenheit = celsius * 9/5 + 32;
+    return fahrenheit;
+
+};
+    const tempToday = todaysWeather(celsius);
+    
+    if(tempToday <= 60){
+        console.log("Stay indoors!");
+    }else{
+        console.log("Go outside!")
+    };
 
 </script>
 	</main>
