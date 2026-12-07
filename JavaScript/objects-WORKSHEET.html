@@ -44,21 +44,21 @@
             When creating an object, what character is used to separate property names from their values?
         </p>
         <div class="answer">
-            Replace this text with the solution to the above question/problem.
+            colon
         </div>
         <h4>Question 5</h4>
         <p class="question">
             When creating an object, what character is used to separate the property/value pairs in an object?
         </p>
         <div class="answer">
-            Replace this text with the solution to the above question/problem.
+            comma
         </div>
         <h4>Question 6</h4>
         <p class="question">
             What operator is used to access a property of an object?
         </p>
         <div class="answer">
-            Replace this text with the solution to the above question/problem.
+            dot
         </div>
 
         <h1>Coding Problems</h1>
@@ -74,7 +74,12 @@
         // The function should have a parameter named minutes
         // The function should return the number of hours based on the parameter
         // After you declare the function, invoke it like so: console.log(convertMinutesToHours(90));
+            function convertMinutesToHours(minutes){
+                const numOfHours = minutes / 60;
+                return numOfHours;
+        };
 
+        console.log(convertMinutesToHours(90));
 
 
         // Another Review Problem
@@ -83,7 +88,15 @@
         // If the user enters 'pizza', then log "We have pizza!"
         // If the user enters 'spagetti', then log "We have spagetti!"
         // If the user enters anything other than 'pizza' or 'spagetti', then log "We don't have that!"
+        const insertInput = prompt("What's your favorite food?");
 
+        if(insertInput == "Pizza"){
+            console.log("we have pizza!");
+        }else if(insertInput == "Spaghetti"){
+            console.log("we have spaghetti");
+        }else{
+            console.log("we don't have that!");
+        };
 
 
 
@@ -101,7 +114,12 @@
 
         // Now log just the 'title' property of myBook.
 
+        const myBook = {
+            title: "Heroes Of Olympus",
+            author: "Rick Riordan"
+        };
 
+        console.log(myBook)
 
         
         // Problem 2
@@ -126,7 +144,12 @@
 
         // now log the student variable
         // Hint: console.log(student);
-
+        const student = {};
+        student.firstName = "Bob",
+        student.lastName = "Smith",
+        student.age = 22,
+        student.underGrad = true
+        console.log(student)
 
 
 
@@ -146,6 +169,14 @@
 
         // now log the car variable
         // Hint: console.log(car);
+        const car = { 
+            make: "Pontiac",
+            model: "Torrent",
+            year: 2006,
+            used: true};
+
+
+        console.log(car);
 
 
         
@@ -157,6 +188,14 @@
         //     const sandwich = {bread:"wheat", meat:"roast turkey", size:"large"};
 
         // Log each object after you create it.
+        const books = {read:9, genre:"young adult adventure", toRead:6};
+        console.log(books);
+
+        const food = {style:"french cuisine", favoriteFoodType:"mexican cuisine", favoriteDish:"Ramen"};
+        console.log(food);
+
+        const games = {favoriteGame:"God of War", hoursPlayed:887, favoriteGenre:"rpg"};
+        console.log(games);
         
 
 
@@ -176,7 +215,14 @@
 
         // now log the computer variable
         // Hint: console.log(computer);
-
+            const computah = {
+                brand: "Dell",
+                hardDrive: {
+                    size: "100G",
+                    type: "sata"
+                }
+            };
+            console.log(computah);
 
 
         </script>

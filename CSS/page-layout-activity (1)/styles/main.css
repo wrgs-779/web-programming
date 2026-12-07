@@ -1,0 +1,110 @@
+/* Most of our CSS code will go here*/
+*{
+ box-sizing: border-box;
+}
+
+body{
+    font-family: Times New Roman;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+header{
+    background-color: forestgreen;
+    color: skyblue;
+    padding: 20px;
+}
+
+nav{
+    background-color: violet;
+    color: cyan;
+}
+
+#content{
+    display: flex;
+    flex: auto;
+}
+
+main{
+    width: 70%;
+    padding: 20px;
+}
+
+aside{
+    background-color: gold;
+    width: 30%;
+    padding: 20px;
+}
+
+footer{
+    background-color: midnightblue;
+    color: aqua;
+    padding: 20px;
+}
+
+nav ul{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+nav li{
+    padding: 20px;
+}
+
+nav a{
+    color: gold;
+    text-decoration: darkblue;
+}
+
+#menu-button{
+    display: none;
+}
+
+
+
+
+
+@media all and (max-width : 800px) {
+	
+	#content{
+        display: block;
+    }
+
+    main, aside{
+        width: 100%;
+    }
+
+    header{
+        height: 44px;
+    }
+
+    #menu-button{
+        display: flex;
+        position: absolute;
+        top: 0px;
+        right: 0px;
+        height: 44px;
+        width: 44px;
+        color: orange;
+        font-weight: bold;
+        justify-content: center;
+        align-items: center;
+    }
+
+    nav{
+        display: none;
+    }
+
+    nav.open{
+        display: block;
+    }
+
+    nav ul{
+        display: block;
+    }
+    /* h1{
+        background-color: crimson;
+    } */
+
+}

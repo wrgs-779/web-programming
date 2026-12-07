@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+    </head>
+    <body>
+        <h1 id="main-heading">Dom Objects</h1>
+        <img id="imgbws" src="../images/browser icon.webp" alt="hero and castle">
+        <ul id="fruit-list">
+            <li>Apples</li>
+        </ul>
+    </body>
+</html>
+<script>
+    console.dir(window.document);
+    const h1 = document.getElementById("main-heading");
+    console.dir(h1);
+    h1.innerHTML = "Heroes will save olympus";
+    h1.style.color = "green";
+    h1.style.backgroundColor = "Orange";
+    const img = document.getElementById("imgbws");
+    console.log(img);
+    img.src = "../images/browser icon.webp";
+    img.alt = "Hero and Castle"
+
+    const fruitList = document.getElementById("fruit-list");
+    console.dir(fruitList);
+    console.log(fruitList.innerHTML);
+    fruitList.innerHTML += "<li>Oranges</li>";
+
+</script>
