@@ -100,7 +100,7 @@
                 What function would you use to convert a string to a number that has a decimal in it (a 'float')?
             </p>
             <div class="answer">
-                Replace this text with the solution to the above question/problem.
+                parseFloat
             </div>
 
             <b>Question 8</b>
@@ -112,7 +112,7 @@
                     alert("Hello Bob! That's a common first name!");
                 }</code></pre>
             <div class="answer">
-                Replace this text with the solution to the above question/problem.
+                "Bob" is not being assigned as a string value properly and needs to be set with the syntax ==
             </div>
             <b>Question 9</b>
             <p class="question">
@@ -133,7 +133,7 @@
                 Explain the difference between <b>stepping over</b> and <b>stepping into</b> a line of code when using the debugger.
             </p>
             <div class="answer">
-                Replace this text with the solution to the above question/problem.
+                dev tools that help manuever around code. stepping over as implied skips aline of code from original placement as stepping into enters the the next line of code from original placement
             </div>
             <h1>Coding Problems</h1>
             <h3>Coding Problems - See the 'script' tag at the bottom of the page. You will have to write some JavaScript code in it.</h3>
@@ -156,14 +156,12 @@ const daysPerYear = 365;
 // After you declare the function, then invoke it like so:
 // 		console.log(convertToDays(7));
 //		(you should see 2555 in the console)
-const numOfYears = 1
-function convertToDays(daysPerYear, numOfYears){
-    const numOfDays = numOfYears * daysPerYear;
-    return numOfDays;
-    
+function convertToDays(numOfYear){
+    const totalNumDays = numOfYear * daysPerYear
+    return totalNumDays;
 };
 
-console.log(convertToDays(7))
+console.log(convertToDays(7));
 
 
 console.log("Problem 2");
@@ -172,7 +170,20 @@ console.log("Problem 2");
 //  If the user likes wine, then log "I recommend our cabernet".
 //  If the user does not like wine, then log "I recommend our tap beer"
 // If the user is under 21 then log "I recommend the chocolate milk".
+let user1 = prompt("Enter your age");
 
+if(user1 >= 21){
+    user1 = prompt("Do you enjoy a glass of wine? (y/n)");
+    if(user1 == "y"){
+        console.log("I recommend our cabernet");
+    }else if(user1 == "n"){
+        console.log("I recommend our tap beer");
+    }else{
+
+    };
+}else if(user1 < 21){
+    console.log("I recommend the chocalate milk");
+};
 
 
 
@@ -249,7 +260,16 @@ const medicareRate = 0.02;
 // When you are done writing the function, invoke/call it like so: console.log(calculateTotalDeductions(1500));
 // (you should see 420 in the console)
 
+function calculateTotalDeductions(earnings){
+    const taxedRate = earnings * federalTaxRate; 
+    const taxedRate1 = earnings * stateTaxRate;
+    const taxedRate2 = earnings * socialSecurityRate;
+    const taxedRate3 = earnings * medicareRate;  
+    
+    return taxedRate + taxedRate1 + taxedRate2 + taxedRate3;
+};
 
+console.log(calculateTotalDeductions(1500));
 
 console.log("Problem 6");
 // Create a simple quiz game with 3 questions...
@@ -261,17 +281,80 @@ console.log("Problem 6");
 // that says "You lose!" and the game should end. For example, if the user does not
 // answer the first question correctly, then they should not be asked another question,
 // they should just see an alert that says 'You lose!'
+alert("you are on a path")
+let hero1 = prompt("make your choice hero! (run, walk, stroll)")
 
+if(hero1 == "run"){
+    hero1 = prompt("you encounter a mysterious knight (greet, attack, sneak around, draw sword)");
+    if(hero1 == "greet"){
+        alert("the knight is spooked and attacks, you lose!")
+    }else if(hero1 == "attack"){
+        alert("Knigh is wary of attackers, you lose!")
+    }else if(hero1 == "sneak around"){
+        hero1 = prompt("you slip and stumble backwards (stand, defend)")
+        if(hero1 == "stand"){
+            alert("knight is quick and attacks, you lose!")
+        }else if(hero1 == "defend"){
+            alert("knight is at advantage and swift to attack! you lose!")
+        }else{
+            alert("stay on your path young hero!")
+        }
+    }else if(hero1 == "draw sword"){
+        hero1 = prompt("Very bold of you hero! the knight is hesitant, make your move (interrogate, strike, depart)");
+        if(hero1 == "interrogate"){
+            alert("the knight appreciates your rationale judgment and shows gratitude by backing down surrounding troops, you have survived the encounter! you win!!!")
+        }else if(hero1 == "strike"){
+            alert("surrounding reinforcements move swiftly, hidden awaiting you decision. you lose!")
+        }else if(hero1 == "depart"){
+            alert("you are unknown, you cannot simply be let go, and have overshown your hand, the knight directs his troops to move in and capture you, you lose!")
+        }else{
+            alert("stay on your path hero")
+        }
+    }
+}else if(hero1 == "walk"){
+    hero1 = prompt("your pace is to slow and you ar being tracked!(sprint, run, jog)")
+    if(hero1 == "sprint"){
+        alert("you run into a group of knights that have made camp and they make quick work of you capturing and taking you prisoner")
+    }else if(hero1 == "run"){
+        hero1 = prompt("you lack sense of urgency hero, it is too late (hide, sprint)")
+        if(hero1 == "hide"){
+            alert("you cannot hide for what has come for you hero, you lose!")
+        }else if(hero1 == "sprint"){
+            alert("you hesitate again to do what needs to be done, prolonging your journey, timing of encounters can be a blessing, and you have forfeited yours. You lose!")
+        }else{
+            alert("stay on your path hero")
+        }
+    }else if(hero1 == "jog"){
+        alert("you lack what needs to be done, forfeiting your right to this quest. what has been destined to come for you will whisk you away. you lose!")
+    }else{
 
-
-
+    }
+}else if(hero1 == "stroll"){
+    hero1 = prompt("your leisure has cost you, check your surroundings!(sprint, check, hide)")
+    if(hero1 == "sprint"){
+        alert("you have lost all advantages, you lose!")
+    }else if(hero1 == "check"){
+        alert("you turn to face a giant, a elder being of much older god's that excels in the art of the hunt. You have lost!")
+    }else if(hero1 == "hide"){
+        alert("you have chosen poorly and what has for you has caught up, and you cannot hide from your destiny or a god of the hunt. You lose!")
+    }else{
+        alert("stay on your path hero")
+    }
+}else{
+    alert("you cannot avoid your destiny foolish hero!")
+}
 
 console.log("Problem 7");
 // Write a function named getAverage that takes 3 parameters (each one is a number) and returns the avg of the numbers.
 // After you declare/define the function, invoke it a few times and make sure that it is working properly.
+function getAverage(no1, no2, no3){
+    let average = (no1 + no2 + no3) /3;
+    return average;
+};
 
-
-
+console.log(getAverage(188, 257, 63))
+console.log(getAverage(16, 444, 786))
+console.log(getAverage(222, 635, 547))
 
 
 console.log("Problem 8");
@@ -283,7 +366,21 @@ console.log("Problem 8");
 // 60 - 69 should return "D"
 // A test score lower than 60 should return "F"
 // Test the function by calling/invoking it a few times (log each return value). Make sure to test all possible return letters.
+function calculateLetterGrade(aNum){
+    if(aNum >= 90){
+        return "A"
+    }else if(aNum >= 80){
+        return "B"
+    }else if(aNum >= 70){
+        return "C"
+    }else if(aNum >= 60){
+        return "D"
+    }else{
+        return "F"
+    }
+};
 
+console.log(calculateLetterGrade(65));
 
 
 
