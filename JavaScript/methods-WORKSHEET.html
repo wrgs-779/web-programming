@@ -68,8 +68,22 @@
 	The body of the print method can simply log the values of each property in the object.
 	Finally, invoke the print() method.
 	*/
-
-
+        const userMail = {
+            toName: "Betty Johnson",
+            toAddress: "1224 Main Sreet",
+            fromName: "Charles Jones",
+            fromAddress: "212 N. Park Ave.",
+            message: "Hello Betty, Please call me when you can, Chuck",
+            print: function(){
+                console.log(this.toName)
+                console.log(this.toAddress)
+                console.log(this.fromName)
+                console.log(this.fromAddress)
+                console.log(this.message)
+            }
+        };
+        
+        userMail.print();
 
 
 	/*
@@ -104,7 +118,16 @@
 	Add at least one method, the method can simply log a simple message to the console that would describe what the method would do in a real program.
 	Make sure to invoke the method after you create the object.
 	*/
+    const game = {
+        gameTitle: "God of war",
+        gameType: "hack and slash",
+        screenDisplay: function(){
+            console.log("this method would be called to grab info for the scree display. which a game title and type would be useful to know")
 
+        }
+    };
+
+    game.screenDisplay()
 	</script>
 </main>
 <footer>
