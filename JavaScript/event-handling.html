@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+    <html>
+    <head>
+        <meta charset="utf-8">
+        <title>Event Handling</title>
+        <script type="text/javascript">
+
+        </script>
+    </head>
+    <body>
+        <h1>Event Handling</h1>
+
+        <h2>Mouse Click Events</h2>
+        <input type="button" id="btn1" value="Button 1">
+        <br><br>
+
+        <input type="button" id="btn2" value="Button 2">
+        <input type="button" id="btn3" value="Button 3">
+        <br><br>
+
+        <h2>Mouse Move Events</h2>
+        Mouse Position X:<input type="text" size="3" id="txtPageX" />
+        <br/>
+        Mouse Position Y:<input type="text" size="3" id="txtPageY" />
+    </body>
+    </html>
+    <script>
+        // PUT YOUR JAVASCRIPT CODE HERE
+        const btn1 = document.getElementById('btn1');
+
+        btn1.onclick = function(){
+            console.log("You clicked the button");
+        };
+
+        btn1.onmouseover = functiom(){
+            console.log("you moused ")
+        }
+    </script>
