@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Practicing Arrays</title>
+    </head>
+    <body>
+        
+    </body>
+    </html>
+    <script>
+    console.log("PROBLEM 1");
+    // Loop through the array and figure out how many As are in the testScores array (assume 90 and above is an A)
+    const testScores = [75, 83, 91, 95]
+    let scores = 0
+
+    for(x = 0; x < testScores.length; x++){
+        if(testScores[x] >= 90){
+            scores++;
+        };
+        console.log(scores)
+    };
+    
+    
+    console.log("PROBLEM 2");
+    // Loop through the employees array to find the employee whose last name matches the input variable.
+    // If you find a match, use it to intialize the matchingEmployeeObj variable, and break out of the loop. 
+    // After the loop, log the matchingEmployeeObj variable to the console. 
+    // If no match is found, matchingEmployeeObj should remain null.
+    const employees = [
+    { firstName: "John", lastName: "Doe", age: 30, position: "Software Engineer", department: "Development" },
+    { firstName: "Jane", lastName: "Smith", age: 28, position: "UI/UX Designer", department: "Design" },
+    { firstName: "Mike", lastName: "Johnson", age: 35, position: "Project Manager", department: "Design" }
+    ];
+    
+    
+    const input = prompt("Enter the last name of the employee you want to find:");
+    let matchingEmployeeObj = null; // If you find a match, assign it to this variable
+    
+    for(y = 0; y < employees.length; y++){
+        if(input == employees[y].lastName){
+            matchingEmployeeObj = employees[y];
+            break;
+        };
+    };
+    if(matchingEmployeeObj != null){
+        console.log(matchingEmployeeObj);
+    }else{
+        console.log("We could not find an employee with a last name of" + input);
+    }
+    </script>
