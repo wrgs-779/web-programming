@@ -27,35 +27,35 @@
 	        What is the difference between a while loop and a for loop?
 	    </p>
 	    <div class="answer">
-	        Replace this text with the solution to the above question/problem.
+	        while loop will run for as long as its boolean expression resolves with the boolean expression being true, for loops have specific set of loops to excute
 	    </div>
 	    <h4>Question 2</h4>
 	    <p class="question">
 	        What is an <b>iteration</b>?
 	    </p>
 	    <div class="answer">
-	        Replace this text with the solution to the above question/problem.
+	        the output of the code? what the count displays  
 	    </div>
 	    <h4>Question 3</h4>
 	    <p class="question">
 	        What is the meaning of the <b>current element</b> in a loop?
 	    </p>
 	    <div class="answer">
-	        Replace this text with the solution to the above question/problem.
+	        the iteration being processed at hand 
 	    </div>
 	    <h4>Question 4</h4>
 	    <p class="question">
 	        What is a 'counter variable'?
 	    </p>
 	    <div class="answer">
-	        Replace this text with the solution to the above question/problem.
+	        A tool that is declared to contain a for loop by setting limits until it is achieved 
 	    </div>
 	    <h4>Question 5</h4>
 	    <p class="question">
 	        What does the <b>break;</b> statement do when used inside a loop?
 	    </p>
 	    <div class="answer">
-	        Replace this text with the solution to the above question/problem.
+	        cuts the loop from generating another iteration from where it is placed
 	    </div>
 		
 		<h4>Question 6</h4>
@@ -70,7 +70,7 @@
 		}
 		</code></pre>
 		<div class="answer">
-	        Replace this text with the solution to the above question/problem.
+	        repeats interations currently in the console port
 	    </div>
 
 		<h1>Coding Problems</h1>
@@ -92,9 +92,14 @@
     	Inside the body of the loop, simply log x.
     	(the console should log 1,2,3,4, and 5 when you run this code).
     	*/
-
-  	
-
+        // const allH4elements = document.getElementsByTagName("h4");
+        //         for(let x = 0; x < allH4elements.length; x++){
+        //             console.log(allH4elements[x].innerHTML);
+        //         }
+            
+        for(let x = 1; x <= 5; x++){
+                console.log(x);
+            }
 
    	
 
@@ -108,8 +113,24 @@
     	By the time the loop is done you should have the sum stored in 'total'.
     	After the loop, log the 'total' variable.
     	*/
-    	const numbers = [2,4,2,6,5,8,2];
+    	let total = 0;
+        const numbers = [2,4,2,6,5,8,2];
     	
+        for(let i = 0; i < numbers; i++)
+            total += numbers[0];
+            console.log(total)
+            total += numbers[1];
+            console.log(total)
+            total += numbers[2];
+            console.log(total)
+            total += numbers[3];
+            console.log(total)
+            total += numbers[4];
+            console.log(total)
+            total += numbers[5];
+            console.log(total)
+            total += numbers[6];
+            console.log(total)
 
 
 
@@ -123,7 +144,14 @@
 		If so, then increment the numberOfTwos variable.
 		After the loop, console log the numberOfTwos variable
     	*/
-
+            let numbersOfTwos = 0;
+        for(let y = 0; y < numbers.length; y++){
+            if(numbers[y] === 2){
+               numbersOfTwos++;
+            };
+            console.log(numbersOfTwos)
+        }
+            
 
     	console.log("Problem 4");
 
@@ -135,7 +163,13 @@
     	//4. Inside the body of the loop, use the prompt() function to ask the user to 'Guess the random number' and assign the return value to the numberEntered variable. 
     	//5. After the loop, alert this message: "You guessed the number!"
 		// NOTE: there are lots of ways we could tweak this code, for example we could give the user 3 guesses (we can discuss this in class)
+        let numberEntered; 
+        while(numberEntered != randomNumber){
+            numberEntered = prompt("guess the right number");
+            console.log(numberEntered);
+        }
 
+            alert("You guessed the number");
 
 		
     	
