@@ -23,28 +23,28 @@
             What is the term for items that are stored in an array?
         </p>
         <div class="answer">
-            Replace this text with the solution to the above question/problem.
+            Array elements
         </div>
         <h4>Question 2</h4>
         <p class="question">
             The position number of an item in an array is called what?
         </p>
         <div class="answer">
-            Replace this text with the solution to the above question/problem.
+            index number
         </div>
         <h4>Question 3</h4>
         <p class="question">
             What is the index of the first value/element in an array?
         </p>
         <div class="answer">
-            Replace this text with the solution to the above question/problem.
+            the position of the first index number is set at 0 
         </div>
         <h4>Question 4</h4>
         <p class="question">
             True or False - The length of an array is always one greater than it's highest index.
         </p>
         <div class="answer">
-            Replace this text with the solution to the above question/problem.
+            True
         </div>
 
 
@@ -76,6 +76,13 @@
 
 
         // Log the array (again)
+        let user = ["Star Wars episode: iii", "Intestellar", "Troy", "I am legend"];
+            let movies = user;
+            console.log(movies);
+            console.log(movies.length);
+
+            movies[movies.length] = "Star Wars";
+            console.log(movies);
 
 
         console.log("Problem 2");
@@ -103,7 +110,10 @@
         // You wouldn't need to create the 'firstPizza' variable with this approach
 
         // Finally, log the 'pizzas' variable.
-
+            let pizzas = [{size: "large", crust: "thick", topping: "sausage"}, {size: "small", crust: "thin", topping: "pepperoni"}, {size: "medium", crust: "thin", topping: "mushrooms"}];
+                const firstpizza = pizzas[0]
+                    firstpizza.topping = "onions";
+                    console.log(pizzas)
        
         
         </script>
