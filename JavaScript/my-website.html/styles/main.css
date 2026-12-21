@@ -12,7 +12,7 @@
         display: flex;
         height: 40px;
         flex-shrink: 0;
-        font-size: 80px;
+        font-size: 40px;
         justify-content: left;
         box-sizing: border-box;
     }
