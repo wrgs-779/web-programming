@@ -9,12 +9,10 @@
     header{
         font-family: Bitcount Grid Double;
         background-color: forestgreen;
-        display: flex;
         height: 40px;
         flex-shrink: 0;
         font-size: 40px;
         justify-content: left;
-        box-sizing: border-box;
     }
 
     nav{
