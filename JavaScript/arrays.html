@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Arrays</title>
+    </head>
+    <body>
+        
+    </body>
+</html>
+<script>
+    const testScores = [96, 85, 89, 77];
+    console.log(testScores);
+    console.log(testScores[0]);
+    testScores[0] = 100;
+    console.log(testScores);
+    testScores[4] = 100;
+    console.log(testScores);
+    console.log(testScores.length);
+
+    testScores.push(65);
+    console.log(testScores);
+
+    const myFriends = ["Joe", "Betty", "Sally"];
+    const mixedArray = [6, "foo", true];
+
+    const people = [];
+    people[0] = {firstName: "Lu", lastName: "Zhang"}
+    console.log(people);
+    people.push({firstName: "Frank", lastName: "Zhang"});
+    console.log(people);
+
+    const books = [
+        {title: "Harry Potter", author: "J.K Rowling"}, 
+        {title: "Hunger Games", author: "Susan Collins"}
+    ]
+
+    console.log(books[1])
+    console.log(books[1].author);
+
+    const b2 = books[1];
+    console.log(b2.title);
+</script>

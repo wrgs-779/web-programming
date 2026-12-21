@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+
+        <script>
+            
+            window.addEventListener("load", function(){
+                    
+                const btn1 = document.getElementById("btn1");
+                    console.log(typeof btn1);
+                    // btn1.value = "Foooo";
+
+                // btn1.onclick = function(){
+                //     alert("B****, don't ya want to make yourself some MF money!");
+                // }
+
+                // btn1.onmouseout = function(){
+                //     console.log("mouse out");
+                // }
+
+                btn1.addEventListener("click", function(){
+                    alert("B****, don't ya want to make yourself some MF money!")
+                });
+
+                window.addEventListener("mousemove", function(evt){
+                    //console.log(evt)
+                    console.log(evt.pageX, evt.pageY);
+                })
+
+            });
+            
+        </script>
+
+
+    </head>
+    <body>
+        <input id="btn1" type="button" value="Click Me!">
+    </body>
+    
+</html>
